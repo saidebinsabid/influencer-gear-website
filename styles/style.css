@@ -1,0 +1,329 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+*{
+  margin: 0;
+}
+.display-flex {
+  display: flex;
+}
+
+main > section {
+  max-width: 1440px;
+  margin: 100px auto;
+}
+
+.nav-item {
+  list-style: none;
+  margin-right: 40px;
+}
+
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar,
+.banner-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: rgb(58, 58, 58);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+  margin-top: 10px;
+}
+
+.navbar-header {
+  color: rgb(58, 58, 58);
+  font-family: Poppins;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.banner-container {
+  justify-content: space-between;
+}
+
+.banner-info {
+  margin-top: 145.8px;
+  width: 582px;
+  height: 270px;
+}
+
+#banner-header {
+  color: rgb(58, 58, 58);
+  font-family: Poppins;
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 4.37rem;
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+#banner-paragraph {
+  color: rgb(58, 58, 58);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+#btn-primary {
+  margin-top: 16px;
+  width: 196px;
+  height: 44px;
+  border-radius: 41px;
+  border-style: none;
+  background: rgb(224, 44, 109);
+
+  color: rgb(255, 255, 255);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.banner-img {
+  background: url("../images/Circle\ design.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-top: 50.2px;
+  margin-right: 0px;
+}
+
+.banner-img img {
+  width: 100%;
+}
+
+.sponsor {
+  justify-content: center;
+  gap: 135px;
+  margin-top: 60px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.collection-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.collection-header {
+  color: rgb(58, 58, 58);
+  font-family: Poppins;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 4.3rem;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.collection1 {
+  padding: 15px;
+  border-radius: 5px;
+
+  box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, 0.15);
+  background: rgb(255, 255, 255);
+}
+
+.collection1 img {
+  width: 100%;
+  height: auto;
+}
+
+.collection1-header {
+  color: rgb(24, 25, 31);
+  font-family: Poppins;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 2.5rem;
+  letter-spacing: 0%;
+  margin-bottom: 0px;
+}
+
+.collection1-header2 {
+  color: rgba(0, 0, 0, 0.87);
+  font-family: Inter;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0%;
+  margin-top: 6px;
+  margin-bottom: 0px;
+}
+.collection1-paragraph {
+  color: rgb(120, 120, 133);
+  font-family: Inter;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 143%;
+  letter-spacing: 1.8%;
+  margin-bottom: 0px;
+  margin-top: 27px;
+}
+
+.see-more {
+  color: rgba(224, 44, 109, 0.87);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+  position: absolute;
+  right: 240px;
+  margin-top: 50px;
+}
+
+.featured-container {
+  gap: 100px;
+}
+
+.featured-info-header {
+  color: rgb(10, 8, 38);
+  font-family: Poppins;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 3.75rem;
+  letter-spacing: 0px;
+  margin-bottom: 16px;
+}
+
+.featured-info-paragraph {
+  color: rgb(108, 108, 108);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+  letter-spacing: 0px;
+  padding-right: 400px;
+  margin-bottom: 16px;
+}
+
+.join-now {
+  width: 155px;
+  height: 44px;
+  background: rgb(224, 44, 109);
+  border-style: none;
+
+  color: rgb(255, 255, 255);
+  font-family: Poppins;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+  text-align: center;
+}
+.foot-container {
+  background: rgb(10, 8, 38);
+  text-align: center;
+}
+
+.foot-info-header {
+  color: rgb(255, 255, 255);
+  font-family: Poppins;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2.2rem;
+  letter-spacing: 0px;
+  padding-top: 50px;
+}
+
+.foot-info-paragraph {
+  color: rgb(217, 219, 225);
+  font-family: Manrope;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  letter-spacing: 0%;
+}
+
+.social-icon {
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 50px;
+}
+
+@media screen and (max-width: 576px) {
+  .navbar,
+  .banner-container {
+    flex-direction: column;
+  }
+  .nav-link {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .banner-container,
+  .featured-container {
+    flex-direction: column-reverse;
+  }
+
+  #banner-header {
+    font-size: 2rem;
+    line-height: 2.6rem;
+    text-align: center;
+  }
+
+  #banner-paragraph {
+    font-size: 0.8rem;
+    line-height: 1.3rem;
+    text-align: center;
+  }
+
+  .banner-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0px;
+    width: 100%;
+  }
+
+  .banner-info button {
+    margin: 0px auto;
+  }
+  .banner-img {
+    margin: 0px auto;
+    background-size: contain;
+  }
+  .sponsor {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .collection-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .see-more {
+    right: 15px;
+  }
+
+  .featured-container {
+    gap: 30px;
+  }
+
+  .featured-image {
+    margin: 0px auto;
+  }
+  .featured-info {
+    text-align: center;
+  }
+
+  .featured-info-paragraph {
+    padding: 0px;
+  }
+}
